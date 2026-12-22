@@ -53,10 +53,10 @@ I build backend and AI systems that hold up in production.
 
 **In review**
 - [vercel/next.js](https://github.com/vercel/next.js/pull/101023) ★ 144k: fix(next-env): keep previously loaded env when a forced reload reads nothing
-- [BerriAI/litellm](https://github.com/BerriAI/litellm/pull/45889) ★ 65k: feat(router): yield session-affinity pin when pinned deployment is saturated
-- [BerriAI/litellm](https://github.com/BerriAI/litellm/pull/45198) ★ 65k: fix(router): re-pin stale session pin when pinned deployment is unhealthy
+- [BerriAI/litellm](https://github.com/BerriAI/litellm/pull/45889) ★ 66k: feat(router): yield session-affinity pin when pinned deployment is saturated
+- [BerriAI/litellm](https://github.com/BerriAI/litellm/pull/45198) ★ 66k: fix(router): re-pin stale session pin when pinned deployment is unhealthy
 
-<sub>13 pull requests shipped across 16 projects · updated Dec 21, 2026 · [All contributions →](https://akshatshah.tech/open-source)</sub>
+<sub>13 pull requests shipped across 16 projects · updated Dec 22, 2026 · [All contributions →](https://akshatshah.tech/open-source)</sub>
 <!-- OPEN-SOURCE:END -->
 
 ### Tech & tools
