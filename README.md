@@ -46,17 +46,17 @@ I build backend and AI systems that hold up in production.
 <!-- OPEN-SOURCE:START -->
 **Merged upstream** (most-starred first)
 - [openclaw/openclaw](https://github.com/openclaw/openclaw/pull/165066) ★ 397k: fix(auto-reply): surface silent inbound media staging failures
-- [MakazhanAlpamys/Soup](https://github.com/MakazhanAlpamys/Soup/pull/1554) ★ 11k: fix(net): use one shared loopback set for every outbound gate
+- [MakazhanAlpamys/Soup](https://github.com/MakazhanAlpamys/Soup/pull/1554) ★ 12k: fix(net): use one shared loopback set for every outbound gate
 - [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp/pull/2652) ★ 8.7k: fix(validation): tell agents how to fix rejected config tool calls
 - [microsoft/PyRIT](https://github.com/microsoft/PyRIT/pull/3048) ★ 5.5k: FIX: preserve child-result links when execution fails in SequentialAttack
 - [reticlehq/reticle](https://github.com/reticlehq/reticle/pull/1562) ★ 1.4k: fix(init): add .reticle/ to .prettierignore when the project uses Prettier
 
 **In review**
 - [vercel/next.js](https://github.com/vercel/next.js/pull/101023) ★ 144k: fix(next-env): keep previously loaded env when a forced reload reads nothing
-- [BerriAI/litellm](https://github.com/BerriAI/litellm/pull/45889) ★ 66k: feat(router): yield session-affinity pin when pinned deployment is saturated
-- [BerriAI/litellm](https://github.com/BerriAI/litellm/pull/45198) ★ 66k: fix(router): re-pin stale session pin when pinned deployment is unhealthy
+- [BerriAI/litellm](https://github.com/BerriAI/litellm/pull/45889) ★ 67k: feat(router): yield session-affinity pin when pinned deployment is saturated
+- [BerriAI/litellm](https://github.com/BerriAI/litellm/pull/45198) ★ 67k: fix(router): re-pin stale session pin when pinned deployment is unhealthy
 
-<sub>13 pull requests shipped across 16 projects · updated Dec 31, 2026 · [All contributions →](https://akshatshah.tech/open-source)</sub>
+<sub>13 pull requests shipped across 16 projects · updated Jan 1, 2027 · [All contributions →](https://akshatshah.tech/open-source)</sub>
 <!-- OPEN-SOURCE:END -->
 
 ### Tech & tools
